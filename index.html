@@ -1,1 +1,426 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>FastFind - Fast Windows File Search Tool</title>
+
+  <meta name="description" content="FastFind is a fast and lightweight Windows file search tool. Find files and folders across local and network drives on Windows 10 and 11.">
+
+  <meta name="keywords" content="FastFind, Windows File Search, Fast File Finder, File Search Software, Network Drive Search, Windows 11 Search">
+
+  <meta name="author" content="FastFind">
+
+  <link rel="canonical" href="https://yasinazary411-cpu.github.io/FastFind/">
+
+  <meta property="og:title" content="FastFind - Find Anything. In Seconds.">
+  <meta property="og:description" content="A fast Windows search tool for local and network drives.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://yasinazary411-cpu.github.io/FastFind/">
+
+  <meta name="theme-color" content="#101827">
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background: #101827;
+      color: #f8fafc;
+      line-height: 1.7;
+    }
+
+    a {
+      text-decoration: none;
+    }
+
+    .container {
+      width: min(1100px, 90%);
+      margin: auto;
+    }
+
+    header {
+      padding: 24px 0;
+      border-bottom: 1px solid #263449;
+    }
+
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .logo {
+      font-size: 25px;
+      font-weight: bold;
+      color: #60a5fa;
+    }
+
+    nav a {
+      color: #cbd5e1;
+      margin-left: 20px;
+      font-size: 14px;
+    }
+
+    .hero {
+      text-align: center;
+      padding: 100px 15px 90px;
+    }
+
+    .tag {
+      display: inline-block;
+      padding: 6px 15px;
+      border-radius: 30px;
+      background: #1e3a5f;
+      color: #93c5fd;
+      font-size: 13px;
+      margin-bottom: 25px;
+    }
+
+    h1 {
+      font-size: clamp(38px, 7vw, 65px);
+      line-height: 1.15;
+      margin-bottom: 22px;
+    }
+
+    h1 span {
+      color: #60a5fa;
+    }
+
+    .hero p {
+      max-width: 680px;
+      margin: 0 auto 32px;
+      color: #aebdd0;
+      font-size: 18px;
+    }
+
+    .buttons {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 13px 25px;
+      border-radius: 9px;
+      font-weight: bold;
+      transition: 0.2s;
+    }
+
+    .primary {
+      background: #2563eb;
+      color: white;
+    }
+
+    .primary:hover {
+      background: #1d4ed8;
+      transform: translateY(-2px);
+    }
+
+    .secondary {
+      border: 1px solid #475569;
+      color: #e2e8f0;
+    }
+
+    .secondary:hover {
+      background: #1e293b;
+    }
+
+    section {
+      padding: 65px 0;
+    }
+
+    .section-title {
+      text-align: center;
+      font-size: 32px;
+      margin-bottom: 15px;
+    }
+
+    .section-subtitle {
+      text-align: center;
+      color: #94a3b8;
+      margin-bottom: 38px;
+    }
+
+    .features {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+    }
+
+    .feature {
+      background: #182538;
+      border: 1px solid #29394f;
+      border-radius: 14px;
+      padding: 25px;
+    }
+
+    .feature .icon {
+      font-size: 30px;
+      margin-bottom: 12px;
+    }
+
+    .feature h3 {
+      margin-bottom: 8px;
+      color: #bfdbfe;
+    }
+
+    .feature p {
+      color: #aebdd0;
+      font-size: 14px;
+    }
+
+    .download {
+      text-align: center;
+      background: #17263b;
+      border-top: 1px solid #29394f;
+      border-bottom: 1px solid #29394f;
+    }
+
+    .download p {
+      color: #aebdd0;
+      margin: 12px 0 25px;
+    }
+
+    .version {
+      color: #93c5fd;
+      font-size: 14px;
+      margin-top: 18px;
+    }
+
+    .faq {
+      max-width: 750px;
+      margin: auto;
+    }
+
+    .faq-item {
+      padding: 20px 0;
+      border-bottom: 1px solid #29394f;
+    }
+
+    .faq-item h3 {
+      color: #bfdbfe;
+      margin-bottom: 7px;
+      font-size: 17px;
+    }
+
+    .faq-item p {
+      color: #aebdd0;
+      font-size: 14px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px 15px;
+      color: #94a3b8;
+      font-size: 13px;
+    }
+
+    footer a {
+      color: #60a5fa;
+    }
+
+    @media (max-width: 600px) {
+      nav {
+        flex-direction: column;
+      }
+
+      nav a {
+        margin: 0 8px;
+      }
+
+      .hero {
+        padding: 70px 10px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <div class="container">
+    <nav>
+      <div class="logo">⚡ FastFind</div>
+      <div>
+        <a href="#features">Features</a>
+        <a href="#download">Download</a>
+        <a href="#faq">FAQ</a>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <section class="hero">
+    <div class="container">
+      <div class="tag">Fast Windows File Search · Version 1.0.0</div>
+
+      <h1>Find Anything.<br><span>In Seconds.</span></h1>
+
+      <p>
+        FastFind is a fast and lightweight Windows search tool
+        designed to help you find files and folders across local
+        and network drives.
+      </p>
+
+      <div class="buttons">
+        <a class="btn primary"
+           href="https://github.com/yasinazary411-cpu/FastFind/releases/download/v1.0.0/FastFind_Setup.zip">
+          ↓ Download FastFind
+        </a>
+
+        <a class="btn secondary"
+           href="https://github.com/yasinazary411-cpu/FastFind">
+          View on GitHub
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section id="features">
+    <div class="container">
+      <h2 class="section-title">Why FastFind?</h2>
+      <p class="section-subtitle">
+        A simple and efficient way to search your files.
+      </p>
+
+      <div class="features">
+
+        <div class="feature">
+          <div class="icon">⚡</div>
+          <h3>Fast Search</h3>
+          <p>
+            Find files and folders quickly with a search experience
+            designed for speed.
+          </p>
+        </div>
+
+        <div class="feature">
+          <div class="icon">💻</div>
+          <h3>Local Drive Search</h3>
+          <p>
+            Search files and folders across your local Windows drives.
+          </p>
+        </div>
+
+        <div class="feature">
+          <div class="icon">🌐</div>
+          <h3>Network Drive Support</h3>
+          <p>
+            Search files across supported network locations and NAS drives.
+          </p>
+        </div>
+
+        <div class="feature">
+          <div class="icon">🎯</div>
+          <h3>Simple Interface</h3>
+          <p>
+            A clean and user-friendly interface that makes finding
+            files easier.
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="download" id="download">
+    <div class="container">
+      <h2 class="section-title">Download FastFind</h2>
+
+      <p>
+        Get FastFind 1.0.0 and experience a faster way
+        to search files on Windows.
+      </p>
+
+      <div class="buttons">
+        <a class="btn primary"
+           href="https://github.com/yasinazary411-cpu/FastFind/releases/download/v1.0.0/FastFind_Setup.zip">
+          Download for Windows
+        </a>
+
+        <a class="btn secondary"
+           href="https://github.com/yasinazary411-cpu/FastFind/releases/latest">
+          Release Details
+        </a>
+      </div>
+
+      <div class="version">
+        Version 1.0.0 · Windows 10 and Windows 11
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="container">
+      <h2 class="section-title">Frequently Asked Questions</h2>
+
+      <div class="faq">
+
+        <div class="faq-item">
+          <h3>What is FastFind?</h3>
+          <p>
+            FastFind is a Windows application for searching files
+            and folders across local and network drives.
+          </p>
+        </div>
+
+        <div class="faq-item">
+          <h3>Which Windows versions are supported?</h3>
+          <p>
+            FastFind is designed for Windows 10 and Windows 11.
+          </p>
+        </div>
+
+        <div class="faq-item">
+          <h3>Does FastFind support network drives?</h3>
+          <p>
+            Yes. FastFind supports searching supported network
+            locations as well as local drives.
+          </p>
+        </div>
+
+        <div class="faq-item">
+          <h3>Where can I download FastFind?</h3>
+          <p>
+            You can download the latest available release
+            from the official GitHub Releases page.
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <p>
+    © 2026 FastFind. All rights reserved.
+  </p>
+  <p>
+    <a href="https://github.com/yasinazary411-cpu/FastFind">
+      GitHub Project
+    </a>
+    ·
+    <a href="https://github.com/yasinazary411-cpu/FastFind/releases/latest">
+      Download
+    </a>
+  </p>
+  <p>Find Anything. In Seconds. ⚡</p>
+</footer>
+
+</body>
+</html>
+
