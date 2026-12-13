@@ -1,4 +1,4 @@
-
+```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -21,6 +21,7 @@
   <meta property="og:description" content="A fast Windows search tool for local and network drives.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://yasinazary411-cpu.github.io/FastFind/">
+  <meta property="og:image" content="https://yasinazary411-cpu.github.io/FastFind/fastfind.png">
 
   <meta name="theme-color" content="#101827">
 
@@ -73,7 +74,7 @@
 
     .hero {
       text-align: center;
-      padding: 100px 15px 90px;
+      padding: 100px 15px 70px;
     }
 
     .tag {
@@ -151,6 +152,35 @@
       text-align: center;
       color: #94a3b8;
       margin-bottom: 38px;
+    }
+
+    /* FastFind Screenshot */
+    .screenshot-section {
+      padding: 35px 0 75px;
+      text-align: center;
+    }
+
+    .screenshot-frame {
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 10px;
+      background: #182538;
+      border: 1px solid #29394f;
+      border-radius: 16px;
+      box-shadow: 0 15px 40px rgba(0, 0, 0, 0.35);
+    }
+
+    .screenshot-frame img {
+      display: block;
+      width: 100%;
+      height: auto;
+      border-radius: 9px;
+    }
+
+    .screenshot-caption {
+      margin-top: 18px;
+      color: #94a3b8;
+      font-size: 14px;
     }
 
     .features {
@@ -243,6 +273,14 @@
       .hero {
         padding: 70px 10px;
       }
+
+      .section-title {
+        font-size: 27px;
+      }
+
+      .screenshot-frame {
+        padding: 5px;
+      }
     }
   </style>
 </head>
@@ -287,6 +325,30 @@
           View on GitHub
         </a>
       </div>
+    </div>
+  </section>
+
+  <!-- FastFind Screenshot -->
+  <section class="screenshot-section">
+    <div class="container">
+      <h2 class="section-title">See FastFind in Action</h2>
+
+      <p class="section-subtitle">
+        A closer look at the FastFind search interface.
+      </p>
+
+      <div class="screenshot-frame">
+        <img
+          src="fastfind.png"
+          alt="FastFind Windows File Search showing search results and file paths"
+          width="1493"
+          height="989"
+          loading="eager">
+      </div>
+
+      <p class="screenshot-caption">
+        FastFind — Fast and simple Windows file search.
+      </p>
     </div>
   </section>
 
@@ -425,3 +487,4 @@
 
 </body>
 </html>
+```
