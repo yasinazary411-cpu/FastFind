@@ -1,1 +1,6 @@
 
+User-agent: *
+Allow: /
+
+Sitemap: https://yasinazary411-cpu.github.io/FastFind/sitemap.xml
+
